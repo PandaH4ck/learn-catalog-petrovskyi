@@ -3,9 +3,9 @@ import ResourceCard from './src/components/ResourceCard';
 import type { Resource } from './src/types';
 
 const resource: Resource = {
-  id: 1,
-  title: 'Векторні криві Безьє',
-  minutes: 10,
+  id: 2,
+  title: 'Растрова корекція кольору',
+  minutes: 20,
 };
 
 export default function App() {
