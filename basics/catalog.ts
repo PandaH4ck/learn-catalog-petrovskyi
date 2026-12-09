@@ -7,7 +7,7 @@ type Resource = {
 const resources: Resource[] = [
   { id: 1, title: 'Векторні криві Безьє', minutes: 10 },
   { id: 2, title: 'Растрова корекція кольору', minutes: 20 },
-  { id: 3, title: 'Базове моделювання в Blender', minutes: 30 },
+  { id: 3, title: 'Полігональне моделювання в Blender', minutes: 30 },
 ];
 
 function selectResources(items: Resource[], maxMinutes: number): Resource[] {
